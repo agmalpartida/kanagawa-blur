@@ -4,15 +4,15 @@ local p = require("kanagawa_blur.variant")(variant)
 
 return {
 	normal = {
-		a = { fg = p.bg_dark, bg = p.blue, gui = "bold" },
+		a = { fg = p.blue, bg = p.surface2, gui = "bold" },
 		b = { fg = p.fg, bg = p.gray2 },
 		c = { fg = p.fg, bg = p.bg_dark },
 	},
-	command = { a = { fg = p.bg_dark, bg = p.accent, gui = "bold" } },
-	insert = { a = { fg = p.bg_dark, bg = p.green, gui = "bold" } },
-	visual = { a = { fg = p.bg_dark, bg = p.magenta, gui = "bold" } },
-	terminal = { a = { fg = p.bg_dark, bg = p.cyan, gui = "bold" } },
-	replace = { a = { fg = p.bg_dark, bg = p.orange, gui = "bold" } },
+	command = { a = { fg = p.accent,  bg = p.surface2, gui = "bold" } },
+	insert  = { a = { fg = p.green,   bg = p.surface2, gui = "bold" } },
+	visual  = { a = { fg = p.magenta, bg = p.surface2, gui = "bold" } },
+	terminal= { a = { fg = p.cyan,    bg = p.surface2, gui = "bold" } },
+	replace = { a = { fg = p.orange,  bg = p.surface2, gui = "bold" } },
 	inactive = {
 		a = { fg = p.gray4, bg = p.bg_dark, gui = "bold" },
 		b = { fg = p.gray4, bg = p.bg_dark },
