@@ -72,15 +72,15 @@ return {
 	StatusLineNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
 	StatusLineTerm = { fg = p.fg, bg = p.gray1 },
 	StatusLineTermNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
-	TabLine = { fg = p.fg_muted },
-	TabLineFill = { bg = p.black },
-	TabLineSel = { fg = p.fg },
+	TabLine = { fg = p.fg_muted, bg = p.bg_dark },
+	TabLineFill = { bg = p.bg_dark },
+	TabLineSel = { fg = p.fg, bg = p.bg_dark },
 
 	-- Terminal
 	Terminal = { fg = p.fg, bg = p.black },
 
 	-- Winbar
-	Winbar = { fg = p.fg, bg = p.gray1 },
+	Winbar = { fg = p.fg, bg = p.bg_dark },
 	WinbarNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
 
 	-- Estilo Italic (si se usa explícitamente)
