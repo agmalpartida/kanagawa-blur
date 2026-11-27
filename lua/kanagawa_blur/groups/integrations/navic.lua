@@ -18,8 +18,8 @@ return {
 	NavicIconsString = { fg = p.green, bg = p.none },
 	NavicIconsNumber = { fg = p.red, bg = p.none },
 	NavicIconsBoolean = { fg = p.yellow, bg = p.none },
-	NavicIconsArray = { fg = p.subtext1, bg = p.none },
-	NavicIconsObject = { fg = p.subtext1, bg = p.none },
+    NavicIconsArray = { fg = p.fg_muted, bg = p.none },
+    NavicIconsObject = { fg = p.fg_muted, bg = p.none },
 	NavicIconsKey = { fg = p.purple, bg = p.none },
 	NavicIconsKeyword = { fg = p.purple, bg = p.none },
 	NavicIconsNull = { fg = p.red, bg = p.none },
@@ -29,5 +29,5 @@ return {
 	NavicIconsOperator = { fg = p.fg, bg = p.none },
 	NavicIconsTypeParameter = { fg = p.green, bg = p.none },
 	NavicText = { fg = p.fg, bg = p.none },
-	NavicSeparator = { fg = p.subtext1, bg = p.none },
+    NavicSeparator = { fg = p.fg_muted, bg = p.none },
 }

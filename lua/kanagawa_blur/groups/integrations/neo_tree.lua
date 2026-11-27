@@ -1,7 +1,7 @@
 local p = require("kanagawa_blur.palette")
 
 return {
-	NeoTreeFloatBorder = { fg = p.gray3, bg = p.bg },
-	NeoTreeFloatTitle = { fg = p.subtext4, bg = p.fg },
-	NeoTreeTitleBar = { fg = p.subtext4, bg = p.gray1 },
+    NeoTreeFloatBorder = { fg = p.gray3, bg = p.bg_dark },
+    NeoTreeFloatTitle = { fg = p.fg, bg = p.gray1 },
+    NeoTreeTitleBar = { fg = p.fg, bg = p.gray1 },
 }

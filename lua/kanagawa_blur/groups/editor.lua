@@ -10,11 +10,11 @@ return {
 	ColorColumn = { bg = p.gray1 },
 	CursorLine = { bg = p.gray1 },
 	Conceal = { fg = p.gray1 },
-	SignColumn = { bg = p.bg, fg = p.fg_muted },
-	FoldColumn = { bg = p.bg, fg = p.fg_muted },
+    SignColumn = { bg = p.bg_dark, fg = p.fg_muted },
+    FoldColumn = { bg = p.bg_dark, fg = p.fg_muted },
 	VertSplit = { fg = p.gray2 },
 	WinSeparator = { fg = p.gray2 },
-	EndOfBuffer = { fg = p.bg },
+    EndOfBuffer = { fg = p.bg_dark },
 
 	-- Cursor y selección (con subtle background)
 	Cursor = { fg = p.black, bg = p.fg },
@@ -59,7 +59,7 @@ return {
 	Folded = { fg = p.gray4 },
 	MatchParen = { fg = p.accent, bg = p.surface1, bold = true },
 	NonText = { fg = p.fg_muted },
-	FloatBorder = { fg = p.gray5, bg = p.bg },
+    FloatBorder = { fg = p.gray5, bg = p.bg_dark },
 	QuickFixLine = { fg = p.red, bg = p.surface1, bold = true },
 	SpecialKey = { fg = p.fg_muted },
 	SpellBad = { fg = p.orange, bg = p.surface0 },
@@ -68,20 +68,20 @@ return {
 	SpellRare = { fg = p.accent, bg = p.surface0 },
 
 	-- Barra de estado y pestañas
-	StatusLine = { fg = p.fg, bg = p.bg_dark },
-	StatusLineNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
+    StatusLine = { fg = p.fg, bg = p.bg_dark },
+    StatusLineNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
 	StatusLineTerm = { fg = p.fg, bg = p.gray1 },
 	StatusLineTermNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
-	TabLine = { fg = p.fg_muted },
-	TabLineFill = { bg = p.black },
-	TabLineSel = { fg = p.fg },
+    TabLine = { fg = p.fg_muted, bg = p.bg_dark },
+    TabLineFill = { bg = p.bg_dark },
+    TabLineSel = { fg = p.fg, bg = p.bg_dark },
 
 	-- Terminal
-	Terminal = { fg = p.fg, bg = p.black },
+    Terminal = { fg = p.fg, bg = p.black },
 
 	-- Winbar
-	Winbar = { fg = p.fg, bg = p.gray1 },
-	WinbarNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
+    Winbar = { fg = p.fg, bg = p.bg_dark },
+    WinbarNC = { fg = p.fg_muted, bg = p.bg_dark }, -- Mantenemos fg_muted aquí
 
 	-- Estilo Italic (si se usa explícitamente)
 	Italic = { fg = p.blue, italic = true },

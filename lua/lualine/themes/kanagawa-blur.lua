@@ -1,6 +1,8 @@
-local config = require("kanagawa_blur.config")
-local variant = config.variant or "blur"
-local p = require("kanagawa_blur.variant")(variant)
+local theme = require("kanagawa_blur.theme")
+local _, p = (function()
+  local name, palette = theme.build()
+  return name, palette
+end)()
 
 return {
 	normal = {
